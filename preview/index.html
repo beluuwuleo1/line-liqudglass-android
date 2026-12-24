@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#162321"><title>Clear Glass Dock — Concept</title>
+<style>
+:root{color-scheme:dark;font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif}
+*{box-sizing:border-box}body{margin:0;min-height:100svh;overflow:hidden;color:#fff;background:#152523}
+.wallpaper{position:fixed;inset:0;background:radial-gradient(ellipse at 72% 63%,rgba(241,151,91,.72),transparent 29%),radial-gradient(ellipse at 18% 25%,rgba(52,151,139,.72),transparent 32%),radial-gradient(ellipse at 80% 12%,rgba(220,203,153,.46),transparent 25%),linear-gradient(135deg,#10211f,#384b43 48%,#76533e)}
+.content{position:relative;z-index:1;min-height:100svh;display:flex;flex-direction:column;justify-content:space-between;padding:clamp(22px,6vw,64px)}
+.top{display:flex;justify-content:space-between;color:rgba(255,255,255,.82);font-size:14px;letter-spacing:.08em;text-transform:uppercase}
+.hero{max-width:620px;margin:auto 0}h1{font-size:clamp(48px,10vw,100px);line-height:.94;font-weight:550;letter-spacing:-.07em;margin:0 0 18px}
+p{color:rgba(255,255,255,.76);font-size:clamp(15px,2vw,19px);line-height:1.55;max-width:440px}
+.dock-wrap{display:flex;justify-content:center;padding-bottom:max(8px,env(safe-area-inset-bottom))}
+.dock{display:flex;align-items:center;gap:clamp(7px,2vw,15px);padding:12px 16px;border-radius:30px;background:linear-gradient(145deg,rgba(255,255,255,.24),rgba(255,255,255,.075) 42%,rgba(20,30,29,.16));border:1px solid rgba(255,255,255,.38);box-shadow:inset 0 1px 0 rgba(255,255,255,.42),inset 0 -1px 0 rgba(0,0,0,.12),0 18px 55px rgba(0,0,0,.24);-webkit-backdrop-filter:blur(28px) saturate(170%);backdrop-filter:blur(28px) saturate(170%);position:relative}
+.item{width:58px;height:58px;border-radius:19px;display:grid;place-items:center;color:#fff;background:linear-gradient(145deg,rgba(255,255,255,.26),rgba(255,255,255,.07));border:1px solid rgba(255,255,255,.24);font-size:25px;transition:transform .18s}
+.item:hover{transform:translateY(-5px) scale(1.04)}.caption{text-align:center;font-size:11px;color:rgba(255,255,255,.78);margin-top:7px}
+button{font:inherit;cursor:pointer}@media(max-width:420px){.item{width:52px;height:52px}.dock{gap:7px;padding:10px 11px}.content{padding:24px}}
+</style></head>
+<body><div class="wallpaper"></div><main class="content">
+<header class="top"><span>Interface study / 01</span><span>Clear glass</span></header>
+<section class="hero"><h1>Light.<br>Depth.<br>Clarity.</h1><p>A transparent Liquid Glass dock concept. The wallpaper remains visible beneath the surface, with blur, saturation, edge highlights and soft depth.</p></section>
+<footer class="dock-wrap"><nav class="dock" aria-label="Concept dock">
+<div><button class="item" aria-label="Chats">▤</button><div class="caption">Chats</div></div>
+<div><button class="item" aria-label="Contacts">♙</button><div class="caption">People</div></div>
+<div><button class="item" aria-label="Calls">⌕</button><div class="caption">Calls</div></div>
+<div><button class="item" aria-label="Settings">⚙</button><div class="caption">Settings</div></div>
+</nav></footer></main></body></html>
